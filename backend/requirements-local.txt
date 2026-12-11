@@ -1,0 +1,7 @@
+-r requirements.txt
+# Model card pin. Transformers 5 rejects this checkpoint's head_dim
+# unless sallm llama compatibility is registered first. See docs/MODEL.md.
+transformers>=4.52.4,<5
+torch
+accelerate
+safetensors
